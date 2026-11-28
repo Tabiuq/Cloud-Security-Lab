@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+override.tf
+override.tf.json
+
+# Audit output (may contain account IDs)
+findings*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
