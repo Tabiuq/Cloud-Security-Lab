@@ -11,6 +11,10 @@ A hands-on AWS security lab built with Terraform. It deploys an **intentionally 
 | [03](labs/03-open-security-group.md) | SSH/RDP open to 0.0.0.0/0 | Network controls, SSM Session Manager, guardrails in code | T1133, T1562.007 |
 | [04](labs/04-logging-and-threat-detection.md) | No CloudTrail trail, no GuardDuty | CloudTrail, GuardDuty, EventBridge alerting, Athena threat hunting | T1562.008 |
 
+## Interactive simulation
+
+Open [`Cloud Incident Simulation.html`](Cloud%20Incident%20Simulation.html) locally in any modern browser, or play it online: **[Cloud Incident Simulation](https://tabiuq.github.io/Cloud-Security-Lab/Cloud%20Incident%20Simulation.html)** (GitHub Pages).
+
 ## Repository layout
 
 ```
